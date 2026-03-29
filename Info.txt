@@ -1,0 +1,27 @@
+Nombre del Alumno: Omar Fernando Lopez Maravilla.  
+
+Nombre del personaje:  
+
+CubiBot
+
+Descripción:
+CubiBot es un personaje estilo voxel creado completamente en Blender. Está inspirado en el estilo visual de Crossy Road, utilizando formas cúbicas simples para su construcción.
+
+Es un robot curioso y energético que cuenta con una mochila de batería que le proporciona energía. Su diseño resalta por su cabeza grande y ojos expresivos, lo que le da una apariencia amigable y llamativa.
+
+  
+
+Características del modelo:
+
+* Modelado con formas cúbicas y rectangulares
+* Ojos grandes y expresivos
+* Accesorio: mochila tipo batería
+* Uso de materiales simples con colores sólidos
+* Animación básica en la antena (rotación)
+* Diorama sencillo con plataforma tipo terreno
+
+Proceso:
+El modelo fue creado utilizando primitivas básicas en Blender (cubos), escalando y posicionando cada parte del cuerpo. Se aplicaron materiales para diferenciar cada elemento y se organizó la escena mediante el Outliner.
+
+Conclusión:
+El personaje cumple con los requisitos de estilo voxel, manteniendo simplicidad en su construcción pero logrando personalidad mediante proporciones y animación.
